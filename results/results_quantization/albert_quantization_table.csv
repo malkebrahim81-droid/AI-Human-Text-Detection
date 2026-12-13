@@ -1,0 +1,4 @@
+model,size_mb,inference_ms_per_text,accuracy,precision,recall,f1,fp,fn
+ALBERT float32,46.8,889.95,0.998,0.9939,1.0,0.997,1,0
+ALBERT int8 default,23.5,685.68,0.482,0.3753,0.872,0.5248,238,21
+ALBERT int8 per-channel,25.6,684.84,0.39,0.3451,0.9573,0.5073,298,7

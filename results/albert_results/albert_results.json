@@ -1,0 +1,18 @@
+{
+  "model": "ALBERT (albert-base-v2)",
+  "accuracy": 0.999,
+  "precision": 0.9977,
+  "recall": 0.9992,
+  "f1": 0.9985,
+  "confusion_matrix": {
+    "tn": 8027,
+    "fp": 9,
+    "fn": 3,
+    "tp": 3924
+  },
+  "training_time_minutes": 31.94,
+  "inference_time_seconds": 71.3,
+  "model_size_mb": 49.0,
+  "num_parameters": 11685122,
+  "seed": 42
+}

@@ -1,0 +1,41 @@
+{
+  "sample_size": 500,
+  "seed": 42,
+  "float32": {
+    "model": "ALBERT float32",
+    "size_mb": 46.8,
+    "inference_ms_per_text": 889.95,
+    "accuracy": 0.998,
+    "precision": 0.9939,
+    "recall": 1.0,
+    "f1": 0.997,
+    "fp": 1,
+    "fn": 0
+  },
+  "int8_default": {
+    "model": "ALBERT int8 default",
+    "size_mb": 23.5,
+    "inference_ms_per_text": 685.68,
+    "accuracy": 0.482,
+    "precision": 0.3753,
+    "recall": 0.872,
+    "f1": 0.5248,
+    "fp": 238,
+    "fn": 21
+  },
+  "int8_per_channel": {
+    "model": "ALBERT int8 per-channel",
+    "size_mb": 25.6,
+    "inference_ms_per_text": 684.84,
+    "accuracy": 0.39,
+    "precision": 0.3451,
+    "recall": 0.9573,
+    "f1": 0.5073,
+    "fp": 298,
+    "fn": 7
+  },
+  "prediction_agreement_percent": {
+    "int8_default": 48.4,
+    "int8_per_channel": 39.2
+  }
+}
