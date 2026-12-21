@@ -1,0 +1,17 @@
+{
+  "model": "Baseline (TF-IDF + Logistic Regression)",
+  "accuracy": 0.9577,
+  "precision": 0.9493,
+  "recall": 0.9203,
+  "f1": 0.9346,
+  "confusion_matrix": {
+    "tn": 7843,
+    "fp": 193,
+    "fn": 313,
+    "tp": 3614
+  },
+  "training_time_minutes": 0.02,
+  "inference_time_seconds": 1.2,
+  "model_size_mb": 0.5,
+  "num_parameters": 10001
+}
