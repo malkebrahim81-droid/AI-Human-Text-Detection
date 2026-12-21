@@ -1,0 +1,18 @@
+{
+  "model": "DistilBERT (distilbert-base-uncased)",
+  "accuracy": 0.9966,
+  "precision": 0.9914,
+  "recall": 0.9982,
+  "f1": 0.9948,
+  "confusion_matrix": {
+    "tn": 8002,
+    "fp": 34,
+    "fn": 7,
+    "tp": 3920
+  },
+  "training_time_minutes": 11.76,
+  "inference_time_seconds": 23.96,
+  "model_size_mb": 268.6,
+  "num_parameters": 66955010,
+  "seed": 42
+}
