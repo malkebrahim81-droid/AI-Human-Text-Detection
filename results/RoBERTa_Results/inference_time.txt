@@ -1,0 +1,2 @@
+Total Inference Time: 0.3804 seconds
+Average Inference Time per Text: 0.003804 seconds
