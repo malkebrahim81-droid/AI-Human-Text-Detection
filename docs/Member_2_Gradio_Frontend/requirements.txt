@@ -1,6 +1,0 @@
-gradio>=5.0,<7.0
-torch>=2.2
-transformers>=4.45
-safetensors>=0.4
-scikit-learn>=1.4
-joblib>=1.3
